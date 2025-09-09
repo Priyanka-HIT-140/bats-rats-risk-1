@@ -1,0 +1,10 @@
+{
+  "rows_joined":907,
+  "dt1_used":"start_time",
+  "dt2_used":"time",
+  "risk_value_counts":{
+    "0":458,
+    "1":449
+  },
+  "rat_minutes_nonzero":742
+}
