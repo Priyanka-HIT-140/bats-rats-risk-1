@@ -13,4 +13,4 @@ This repo contains analysis for Investigation A:
 ## How to run
 ```bash
 python src\data_prep.py
-python src\analysis.py
+python src\analysis.py"# bats-rats-risk" 
